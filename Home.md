@@ -33,6 +33,8 @@ SOFTWARE.
 Future updates will include Voice Client fuctions,
 Automod and other features.
 
-[Documentation](https://github.com/Aayush-Srivastava2410/esycord/wiki/docs)
-[Repository](https://github.com/Aayush-Srivastava2410/esycord)
-[Discord](https://discord.com/users/795873954668871731)
+# [Documentation](https://github.com/Aayush-Srivastava2410/esycord/wiki/docs)  
+
+# [Repository](https://github.com/Aayush-Srivastava2410/esycord)  
+
+# [Discord](https://discord.com/users/795873954668871731)  
