@@ -1,4 +1,4 @@
-esycord Discord API Plugin
+# esycord Discord API Plugin
 --------------------------------------------
 This is a very beginner friendly package
 for all those who wanna make a Discord
@@ -33,8 +33,8 @@ SOFTWARE.
 Future updates will include Voice Client fuctions,
 Automod and other features.
 
-# [Documentation](https://github.com/Aayush-Srivastava2410/esycord/wiki/docs)  
+## [Documentation](https://github.com/Aayush-Srivastava2410/esycord/wiki/docs)  
 
-# [Repository](https://github.com/Aayush-Srivastava2410/esycord)  
+## [Repository](https://github.com/Aayush-Srivastava2410/esycord)  
 
-# [Discord](https://discord.com/users/795873954668871731)  
+## [Discord](https://discord.com/users/795873954668871731)  
